@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ti"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "secondary": "#5e5e5e",
+                "on-secondary-container": "#626262",
+                "on-error-container": "#93000a",
+                "on-primary-fixed-variant": "#004884",
+                "surface-container-low": "#f4f3f3",
+                "outline": "#717783",
+                "surface-dim": "#dadada",
+                "inverse-primary": "#a4c9ff",
+                "background": "#f9f9f9",
+                "on-background": "#1a1c1c",
+                "surface-variant": "#e2e2e2",
+                "on-secondary-fixed": "#1b1c1c",
+                "on-tertiary-container": "#f7feff",
+                "surface": "#f9f9f9",
+                "secondary-container": "#e1dfdf",
+                "on-surface-variant": "#414752",
+                "tertiary-container": "#767474",
+                "inverse-surface": "#2f3131",
+                "on-secondary": "#ffffff",
+                "surface-container-lowest": "#ffffff",
+                "on-secondary-fixed-variant": "#464747",
+                "outline-variant": "#c1c7d4",
+                "surface-container": "#eeeeee",
+                "tertiary-fixed": "#e5e2e1",
+                "inverse-on-surface": "#f1f1f1",
+                "on-tertiary": "#ffffff",
+                "on-primary-fixed": "#001c39",
+                "surface-container-highest": "#e2e2e2",
+                "on-surface": "#1a1c1c",
+                "on-primary-container": "#fdfcff",
+                "secondary-fixed-dim": "#c7c6c6",
+                "surface-bright": "#f9f9f9",
+                "primary-container": "#1876ce",
+                "error": "#ba1a1a",
+                "on-tertiary-fixed-variant": "#474646",
+                "surface-container-high": "#e8e8e8",
+                "primary": "#005da8",
+                "tertiary-fixed-dim": "#c8c6c5",
+                "tertiary": "#5d5c5b",
+                "primary-fixed": "#d4e3ff",
+                "on-tertiary-fixed": "#1c1b1b",
+                "primary-fixed-dim": "#a4c9ff",
+                "secondary-fixed": "#e4e2e2",
+                "error-container": "#ffdad6",
+                "on-primary": "#ffffff",
+                "surface-tint": "#005fac",
+                "on-error": "#ffffff"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+            },
+            "fontFamily": {
+                "headline": ["Inter"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<div class="flex min-h-screen">
+<!-- SideNavBar Shared Component -->
+<aside class="hidden md:flex flex-col h-screen sticky left-0 w-64 bg-[#f9f9f9] dark:bg-neutral-900 border-r-0 py-6 z-40">
+<div class="px-8 mb-10">
+<h1 class="text-lg font-semibold text-neutral-800 dark:text-neutral-100 tracking-wide">The Word</h1>
+<p class="text-[10px] uppercase tracking-widest text-neutral-500 dark:text-neutral-400">Editorial Sanctuary</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center px-8 py-3 text-[#005da8] dark:text-blue-400 bg-[#f4f3f3] dark:bg-neutral-800 font-bold border-r-4 border-[#005da8] ease-in-out duration-200" href="#">
+<span class="material-symbols-outlined mr-4" data-icon="menu_book">menu_book</span>
+<span class="font-['Inter'] text-sm tracking-wide">Scripture</span>
+</a>
+<a class="flex items-center px-8 py-3 text-neutral-500 dark:text-neutral-400 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-all ease-in-out duration-200" href="#">
+<span class="material-symbols-outlined mr-4" data-icon="bookmark">bookmark</span>
+<span class="font-['Inter'] text-sm tracking-wide">Bookmarks</span>
+</a>
+<a class="flex items-center px-8 py-3 text-neutral-500 dark:text-neutral-400 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-all ease-in-out duration-200" href="#">
+<span class="material-symbols-outlined mr-4" data-icon="edit_note">edit_note</span>
+<span class="font-['Inter'] text-sm tracking-wide">Notes</span>
+</a>
+<a class="flex items-center px-8 py-3 text-neutral-500 dark:text-neutral-400 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-all ease-in-out duration-200" href="#">
+<span class="material-symbols-outlined mr-4" data-icon="history">history</span>
+<span class="font-['Inter'] text-sm tracking-wide">History</span>
+</a>
+</nav>
+<div class="px-8 mt-auto">
+<button class="w-full py-3 bg-gradient-to-r from-primary to-primary-container text-on-primary rounded-xl font-medium tracking-wide transition-all active:opacity-80">
+                    Start Reading
+                </button>
+</div>
+</aside>
+<main class="flex-1 flex flex-col min-w-0">
+<!-- TopNavBar Shared Component -->
+<header class="w-full top-0 sticky z-50 bg-[#f9f9f9] dark:bg-neutral-900 flex justify-between items-center px-8 py-4 max-w-full font-['Inter'] antialiased leading-relaxed">
+<div class="flex items-center gap-8">
+<span class="text-2xl font-bold tracking-tight text-neutral-900 dark:text-neutral-50">The Sacred Library</span>
+<div class="hidden lg:flex items-center gap-6">
+<a class="text-[#005da8] dark:text-blue-400 font-semibold border-b-2 border-[#005da8] py-1 transition-colors duration-300" href="#">Tigrinya</a>
+<a class="text-neutral-600 dark:text-neutral-400 hover:text-neutral-900 py-1 transition-colors duration-300" href="#">English</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-sm" data-icon="search">search</span>
+<input class="bg-surface-container-low border-none rounded-full py-2 pl-10 pr-4 text-sm w-64 focus:ring-1 focus:ring-primary" placeholder="Search scripture..." type="text"/>
+</div>
+<button class="p-2 rounded-full hover:bg-[#f4f3f3] dark:hover:bg-neutral-800 transition-colors duration-300">
+<span class="material-symbols-outlined text-neutral-600 dark:text-neutral-400" data-icon="settings">settings</span>
+</button>
+<button class="p-2 rounded-full hover:bg-[#f4f3f3] dark:hover:bg-neutral-800 transition-colors duration-300">
+<span class="material-symbols-outlined text-neutral-600 dark:text-neutral-400" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</header>
+<div class="px-8 py-10 max-w-7xl mx-auto w-full">
+<!-- Header Section with Asymmetric Layout -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+<div class="max-w-2xl">
+<span class="text-xs font-bold uppercase tracking-[0.2em] text-primary mb-4 block">Selection</span>
+<h2 class="text-5xl md:text-7xl font-bold tracking-tighter text-on-background leading-none mb-6">መጽሐፍ ቅዱስ</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed opacity-80">Navigate the living word. Choose a book from the Old or New Testament to begin your spiritual study.</p>
+</div>
+<div class="flex gap-2 p-1 bg-surface-container-low rounded-xl">
+<button class="px-6 py-2 bg-surface-container-lowest rounded-lg font-semibold text-sm shadow-sm transition-all">ብሉይ ኪዳን</button>
+<button class="px-6 py-2 text-on-surface-variant font-semibold text-sm hover:bg-surface-container-high transition-all rounded-lg">ሓድሽ ኪዳን</button>
+</div>
+</div>
+<!-- Bento-style Grid for Books -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-20">
+<!-- Feature Book Card -->
+<div class="lg:col-span-2 lg:row-span-2 relative overflow-hidden rounded-full aspect-square md:aspect-auto bg-primary-container group cursor-pointer">
+<div class="absolute inset-0 z-0 transition-transform duration-700 group-hover:scale-110">
+<img class="w-full h-full object-cover opacity-30 mix-blend-overlay" data-alt="close-up of an ancient illuminated manuscript with golden accents and ornate calligraphy on textured parchment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXJchmubpjo2jVUWKkuIBi7ykIa9XyZuDLnf8FIZy3fSaV3hXkUvhXm20LyScyDtbwIQsOraZvv1oCQN8CVSP1IlkCRKMedQRBKTcuaHoRj2CLJpkSZAySmhRQuNcKn9_Y00B0IkOv6ERAFLIzy2sxnvlCUPWXA-4Pj1IwbuLJD6SxrnF-d0oyjXmHfMg-5Pe9oZ5t0iPlZc_CIwAIx89sMhB3qMTaMNAGHiM23kXnadUf36iyuLbL1MpFsCBu4fO38WWVBW5mOLcJ"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent z-10"></div>
+<div class="relative z-20 h-full p-10 flex flex-col justify-end">
+<span class="text-primary-fixed text-sm font-bold uppercase tracking-widest mb-2">Popular Reading</span>
+<h3 class="text-white text-4xl font-bold mb-4">ኦሪት ዘፍጥረት</h3>
+<p class="text-primary-fixed/80 text-sm mb-6 max-w-sm">The book of beginnings. Explore the creation and the foundational stories of the faith.</p>
+<div class="flex items-center gap-3">
+<span class="px-4 py-1.5 bg-white/20 backdrop-blur-md rounded-full text-xs text-white border border-white/30">50 Chapters</span>
+<span class="px-4 py-1.5 bg-white/20 backdrop-blur-md rounded-full text-xs text-white border border-white/30">History</span>
+</div>
+</div>
+</div>
+<!-- Book Cards -->
+<div class="bg-surface-container-low p-8 rounded-xl hover:bg-surface-container-high transition-all cursor-pointer border border-transparent hover:border-outline-variant/20">
+<span class="text-xs font-bold text-primary mb-2 block">Book 02</span>
+<h3 class="text-xl font-bold mb-1">ኦሪት ዘጸአት</h3>
+<p class="text-on-surface-variant text-sm mb-6">Exodus</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-xs text-secondary font-medium">40 Chapters</span>
+<span class="material-symbols-outlined text-primary" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-xl hover:bg-surface-container-high transition-all cursor-pointer border border-transparent hover:border-outline-variant/20">
+<span class="text-xs font-bold text-primary mb-2 block">Book 03</span>
+<h3 class="text-xl font-bold mb-1">ኦሪት ዘሌዋውያን</h3>
+<p class="text-on-surface-variant text-sm mb-6">Leviticus</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-xs text-secondary font-medium">27 Chapters</span>
+<span class="material-symbols-outlined text-primary" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-xl hover:bg-surface-container-high transition-all cursor-pointer border border-transparent hover:border-outline-variant/20">
+<span class="text-xs font-bold text-primary mb-2 block">Book 04</span>
+<h3 class="text-xl font-bold mb-1">ኦሪት ዘኍልቍ</h3>
+<p class="text-on-surface-variant text-sm mb-6">Numbers</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-xs text-secondary font-medium">36 Chapters</span>
+<span class="material-symbols-outlined text-primary" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-xl hover:bg-surface-container-high transition-all cursor-pointer border border-transparent hover:border-outline-variant/20">
+<span class="text-xs font-bold text-primary mb-2 block">Book 05</span>
+<h3 class="text-xl font-bold mb-1">ኦሪት ዘዳግም</h3>
+<p class="text-on-surface-variant text-sm mb-6">Deuteronomy</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-xs text-secondary font-medium">34 Chapters</span>
+<span class="material-symbols-outlined text-primary" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- Sub-menu Section: Chapter Selection (Mock for active state) -->
+<section class="bg-surface-container-lowest rounded-full p-10 md:p-16 mb-20">
+<div class="flex flex-col md:flex-row md:items-center justify-between mb-12 gap-6">
+<div>
+<div class="flex items-center gap-3 text-primary font-bold text-sm uppercase tracking-widest mb-4">
+<span class="material-symbols-outlined text-sm" data-icon="auto_stories">auto_stories</span>
+                                Selected Book
+                            </div>
+<h2 class="text-4xl font-bold tracking-tight">መዝሙር ዳዊት <span class="text-on-surface-variant/40 font-normal ml-2">Psalms</span></h2>
+</div>
+<button class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors text-sm font-semibold">
+                            Change Book <span class="material-symbols-outlined text-lg" data-icon="swap_horiz">swap_horiz</span>
+</button>
+</div>
+<div class="grid grid-cols-4 sm:grid-cols-6 md:grid-cols-10 lg:grid-cols-12 gap-3">
+<!-- Generating Chapter Chips -->
+<button class="aspect-square flex items-center justify-center rounded-xl bg-primary text-on-primary font-bold text-sm shadow-md transition-all hover:scale-105">1</button>
+<button class="aspect-square flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface font-medium text-sm transition-all hover:bg-surface-container-highest hover:scale-105">2</button>
+<button class="aspect-square flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface font-medium text-sm transition-all hover:bg-surface-container-highest hover:scale-105">3</button>
+<button class="aspect-square flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface font-medium text-sm transition-all hover:bg-surface-container-highest hover:scale-105">4</button>
+<button class="aspect-square flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface font-medium text-sm transition-all hover:bg-surface-container-highest hover:scale-105">5</button>
+<button class="aspect-square flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface font-medium text-sm transition-all hover:bg-surface-container-highest hover:scale-105">6</button>
+<button class="aspect-square flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface font-medium text-sm transition-all hover:bg-surface-container-highest hover:scale-105">7</button>
+<button class="aspect-square flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface font-medium text-sm transition-all hover:bg-surface-container-highest hover:scale-105">8</button>
+<button class="aspect-square flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface font-medium text-sm transition-all hover:bg-surface-container-highest hover:scale-105">9</button>
+<button class="aspect-square flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface font-medium text-sm transition-all hover:bg-surface-container-highest hover:scale-105">10</button>
+<button class="aspect-square flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface font-medium text-sm transition-all hover:bg-surface-container-highest hover:scale-105">11</button>
+<button class="aspect-square flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface font-medium text-sm transition-all hover:bg-surface-container-highest hover:scale-105">12</button>
+<button class="aspect-square flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface font-medium text-sm transition-all hover:bg-surface-container-highest hover:scale-105">13</button>
+<button class="aspect-square flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface font-medium text-sm transition-all hover:bg-surface-container-highest hover:scale-105">14</button>
+<button class="aspect-square flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface font-medium text-sm transition-all hover:bg-surface-container-highest hover:scale-105">15</button>
+<button class="aspect-square flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface font-medium text-sm transition-all hover:bg-surface-container-highest hover:scale-105">16</button>
+<button class="aspect-square flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface font-medium text-sm transition-all hover:bg-surface-container-highest hover:scale-105">17</button>
+<button class="aspect-square flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface font-medium text-sm transition-all hover:bg-surface-container-highest hover:scale-105">18</button>
+<button class="aspect-square flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface font-medium text-sm transition-all hover:bg-surface-container-highest hover:scale-105">19</button>
+<button class="aspect-square flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface font-medium text-sm transition-all hover:bg-surface-container-highest hover:scale-105">20</button>
+<button class="aspect-square flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface font-medium text-sm transition-all hover:bg-surface-container-highest hover:scale-105">21</button>
+<button class="aspect-square flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface font-medium text-sm transition-all hover:bg-surface-container-highest hover:scale-105">22</button>
+<button class="aspect-square flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface font-medium text-sm transition-all hover:bg-surface-container-highest hover:scale-105">23</button>
+<button class="aspect-square flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface font-medium text-sm transition-all hover:bg-surface-container-highest hover:scale-105">24</button>
+</div>
+</section>
+<!-- Additional Books List (Alternative Layout) -->
+<div>
+<h3 class="text-2xl font-bold mb-8">All Books</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="flex items-center justify-between p-6 bg-surface hover:bg-surface-container-low rounded-xl transition-all border-b border-surface-container group">
+<div class="flex items-center gap-6">
+<span class="text-sm font-bold text-on-surface-variant/30 font-mono tracking-tighter">06</span>
+<div>
+<h4 class="font-bold text-lg">መጽሐፈ እያሱ</h4>
+<p class="text-xs uppercase tracking-widest text-secondary">Joshua</p>
+</div>
+</div>
+<span class="text-xs font-semibold text-on-surface-variant group-hover:text-primary transition-colors">24 Chapters</span>
+</div>
+<div class="flex items-center justify-between p-6 bg-surface hover:bg-surface-container-low rounded-xl transition-all border-b border-surface-container group">
+<div class="flex items-center gap-6">
+<span class="text-sm font-bold text-on-surface-variant/30 font-mono tracking-tighter">07</span>
+<div>
+<h4 class="font-bold text-lg">መጽሐፈ መሳፍንት</h4>
+<p class="text-xs uppercase tracking-widest text-secondary">Judges</p>
+</div>
+</div>
+<span class="text-xs font-semibold text-on-surface-variant group-hover:text-primary transition-colors">21 Chapters</span>
+</div>
+<div class="flex items-center justify-between p-6 bg-surface hover:bg-surface-container-low rounded-xl transition-all border-b border-surface-container group">
+<div class="flex items-center gap-6">
+<span class="text-sm font-bold text-on-surface-variant/30 font-mono tracking-tighter">08</span>
+<div>
+<h4 class="font-bold text-lg">መጽሐፈ ሩት</h4>
+<p class="text-xs uppercase tracking-widest text-secondary">Ruth</p>
+</div>
+</div>
+<span class="text-xs font-semibold text-on-surface-variant group-hover:text-primary transition-colors">4 Chapters</span>
+</div>
+<div class="flex items-center justify-between p-6 bg-surface hover:bg-surface-container-low rounded-xl transition-all border-b border-surface-container group">
+<div class="flex items-center gap-6">
+<span class="text-sm font-bold text-on-surface-variant/30 font-mono tracking-tighter">09</span>
+<div>
+<h4 class="font-bold text-lg">ቀዳማዊ መጽሐፈ ሳሙኤል</h4>
+<p class="text-xs uppercase tracking-widest text-secondary">1 Samuel</p>
+</div>
+</div>
+<span class="text-xs font-semibold text-on-surface-variant group-hover:text-primary transition-colors">31 Chapters</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Shared Component -->
+<footer class="w-full py-12 bg-[#f9f9f9] dark:bg-neutral-950 flex flex-col items-center justify-center gap-6 px-4">
+<div class="flex gap-8">
+<a class="text-neutral-400 dark:text-neutral-600 text-xs uppercase tracking-widest font-medium hover:text-[#005da8] dark:hover:text-blue-300 transition-colors opacity-100 hover:opacity-80" href="#">About</a>
+<a class="text-neutral-400 dark:text-neutral-600 text-xs uppercase tracking-widest font-medium hover:text-[#005da8] dark:hover:text-blue-300 transition-colors opacity-100 hover:opacity-80" href="#">Privacy</a>
+<a class="text-neutral-400 dark:text-neutral-600 text-xs uppercase tracking-widest font-medium hover:text-[#005da8] dark:hover:text-blue-300 transition-colors opacity-100 hover:opacity-80" href="#">Terms</a>
+<a class="text-neutral-400 dark:text-neutral-600 text-xs uppercase tracking-widest font-medium hover:text-[#005da8] dark:hover:text-blue-300 transition-colors opacity-100 hover:opacity-80" href="#">Support</a>
+</div>
+<p class="text-neutral-400 dark:text-neutral-600 text-xs uppercase tracking-widest font-medium text-center">
+                    © The Sacred Library. Digital Sanctuary for the Word.
+                </p>
+</footer>
+</main>
+</div>
+<!-- Mobile Navigation Shell -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 bg-surface-container-lowest/80 backdrop-blur-xl border-t-0 flex justify-around items-center py-3 px-4 z-50">
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" data-icon="menu_book" style="font-variation-settings: 'FILL' 1;">menu_book</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Bible</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="bookmark">bookmark</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Saved</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="edit_note">edit_note</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Notes</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Recent</span>
+</button>
+</nav>
+</body></html>

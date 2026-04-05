@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#5e5e5e",
+                        "on-secondary-container": "#626262",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed-variant": "#004884",
+                        "surface-container-low": "#f4f3f3",
+                        "outline": "#717783",
+                        "surface-dim": "#dadada",
+                        "inverse-primary": "#a4c9ff",
+                        "background": "#f9f9f9",
+                        "on-background": "#1a1c1c",
+                        "surface-variant": "#e2e2e2",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "on-tertiary-container": "#f7feff",
+                        "surface": "#f9f9f9",
+                        "secondary-container": "#e1dfdf",
+                        "on-surface-variant": "#414752",
+                        "tertiary-container": "#767474",
+                        "inverse-surface": "#2f3131",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#464747",
+                        "outline-variant": "#c1c7d4",
+                        "surface-container": "#eeeeee",
+                        "tertiary-fixed": "#e5e2e1",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#001c39",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-surface": "#1a1c1c",
+                        "on-primary-container": "#fdfcff",
+                        "secondary-fixed-dim": "#c7c6c6",
+                        "surface-bright": "#f9f9f9",
+                        "primary-container": "#1876ce",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#474646",
+                        "surface-container-high": "#e8e8e8",
+                        "primary": "#005da8",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "tertiary": "#5d5c5b",
+                        "primary-fixed": "#d4e3ff",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "primary-fixed-dim": "#a4c9ff",
+                        "secondary-fixed": "#e4e2e2",
+                        "error-container": "#ffdad6",
+                        "on-primary": "#ffffff",
+                        "surface-tint": "#005fac",
+                        "on-error": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .reading-area {
+            line-height: 2.2; /* Specialized leading for Ethiopic script */
+        }
+        .verse-number {
+            vertical-align: super;
+            font-size: 0.7rem;
+        }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #e2e2e2; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary-fixed">
+<div class="flex h-screen overflow-hidden">
+<!-- SideNavBar -->
+<aside class="hidden md:flex flex-col h-full py-6 bg-[#f9f9f9] dark:bg-neutral-900 h-screen sticky left-0 w-64 border-r-0 font-['Inter'] text-sm tracking-wide">
+<div class="px-6 mb-10">
+<h1 class="text-lg font-semibold text-neutral-800 dark:text-neutral-100">The Word</h1>
+<p class="text-xs text-on-surface-variant opacity-60">Editorial Sanctuary</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-4 px-6 py-3 text-[#005da8] dark:text-blue-400 bg-[#f4f3f3] dark:bg-neutral-800 font-bold border-r-4 border-[#005da8] ease-in-out duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+                    Scripture
+                </a>
+<a class="flex items-center gap-4 px-6 py-3 text-neutral-500 dark:text-neutral-400 hover:bg-neutral-100 dark:hover:bg-neutral-800 ease-in-out duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="bookmark">bookmark</span>
+                    Bookmarks
+                </a>
+<a class="flex items-center gap-4 px-6 py-3 text-neutral-500 dark:text-neutral-400 hover:bg-neutral-100 dark:hover:bg-neutral-800 ease-in-out duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="edit_note">edit_note</span>
+                    Notes
+                </a>
+<a class="flex items-center gap-4 px-6 py-3 text-neutral-500 dark:text-neutral-400 hover:bg-neutral-100 dark:hover:bg-neutral-800 ease-in-out duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+                    History
+                </a>
+</nav>
+<div class="px-6 mt-auto">
+<button class="w-full py-3 rounded-lg bg-gradient-to-r from-primary to-primary-container text-white font-medium hover:opacity-90 transition-opacity">
+                    Start Reading
+                </button>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 flex flex-col min-w-0 overflow-y-auto">
+<!-- TopNavBar -->
+<header class="w-full top-0 sticky z-50 bg-[#f9f9f9] dark:bg-neutral-900 flex justify-between items-center px-8 py-4 max-w-full font-['Inter'] antialiased leading-relaxed">
+<div class="flex items-center gap-8">
+<span class="text-2xl font-bold tracking-tight text-neutral-900 dark:text-neutral-50">The Sacred Library</span>
+<div class="hidden lg:flex items-center gap-6">
+<a class="text-[#005da8] dark:text-blue-400 font-semibold border-b-2 border-[#005da8] cursor-pointer active:opacity-80 transition-colors duration-300" href="#">Tigrinya</a>
+<a class="text-neutral-600 dark:text-neutral-400 hover:text-neutral-900 cursor-pointer active:opacity-80 transition-colors duration-300" href="#">English</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative bg-[#f4f3f3] dark:bg-neutral-800 rounded-full px-4 py-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant text-sm">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-48 p-0" placeholder="Search scriptures..." type="text"/>
+</div>
+<button class="p-2 hover:bg-[#f4f3f3] dark:hover:bg-neutral-800 rounded-full transition-colors duration-300">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<button class="p-2 hover:bg-[#f4f3f3] dark:hover:bg-neutral-800 rounded-full transition-colors duration-300">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</header>
+<!-- Scripture Content Section -->
+<div class="max-w-5xl mx-auto w-full px-8 py-12 lg:py-24">
+<!-- Reading Header -->
+<div class="mb-16 text-center">
+<h2 class="text-sm uppercase tracking-[0.3em] text-primary font-bold mb-4">ኦሪት ዘፍጥረት (Genesis)</h2>
+<h1 class="text-5xl md:text-6xl font-headline font-extrabold tracking-tighter mb-2">ምዕራፍ 1</h1>
+<div class="flex items-center justify-center gap-2 text-on-surface-variant opacity-60">
+<span class="text-xs uppercase tracking-widest">Digital Sanctuary Version</span>
+</div>
+</div>
+<!-- Verse Toggle UI (Appears on focus/interaction) -->
+<div class="sticky top-20 z-40 flex justify-center mb-10">
+<div class="bg-surface-container-lowest/80 backdrop-blur-xl px-2 py-2 rounded-full border border-outline-variant/15 flex items-center gap-1 shadow-sm">
+<button class="px-4 py-2 rounded-full text-xs font-medium hover:bg-surface-container-low transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">share</span> Share
+                        </button>
+<button class="px-4 py-2 rounded-full text-xs font-medium bg-primary-container text-white flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">bookmark</span> Bookmarked
+                        </button>
+<button class="px-4 py-2 rounded-full text-xs font-medium hover:bg-surface-container-low transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">edit_note</span> Add Note
+                        </button>
+<div class="w-px h-6 bg-outline-variant/30 mx-1"></div>
+<div class="flex gap-1 px-2">
+<div class="w-6 h-6 rounded-full bg-yellow-100 border border-yellow-200 cursor-pointer"></div>
+<div class="w-6 h-6 rounded-full bg-blue-100 border border-blue-200 cursor-pointer"></div>
+<div class="w-6 h-6 rounded-full bg-green-100 border border-green-200 cursor-pointer"></div>
+</div>
+</div>
+</div>
+<!-- Reading Canvas -->
+<div class="reading-area text-lg md:text-xl text-on-surface/90 max-w-3xl mx-auto space-y-8">
+<p class="relative group cursor-pointer transition-colors hover:bg-surface-container-low/50 p-2 -m-2 rounded-lg">
+<span class="verse-number font-bold text-primary mr-2">1</span>
+                        ቀዳሚ መጀመርታ እግዚአብሔር ሰማይን ምድርን ፈጠረ። 
+                        <span class="block mt-2 text-on-surface-variant text-base opacity-70 italic font-light">In the beginning God created the heavens and the earth.</span>
+</p>
+<p class="relative group cursor-pointer transition-colors hover:bg-surface-container-low/50 p-2 -m-2 rounded-lg bg-yellow-50/50 ring-1 ring-yellow-100">
+<span class="verse-number font-bold text-primary mr-2">2</span>
+                        ምድሪ ድማ ባዶን ጥራያን ነበረት፡ ኣብ ልዕሊ መዓሙቚ ድማ ጸልማት ነበረ። መንፈስ ኣምላኽ ከኣ ኣብ ልዕሊ ማያት ይዝምቢ ነበረ።
+                        <span class="block mt-2 text-on-surface-variant text-base opacity-70 italic font-light">Now the earth was formless and empty, darkness was over the surface of the deep, and the Spirit of God was hovering over the waters.</span>
+</p>
+<p class="relative group cursor-pointer transition-colors hover:bg-surface-container-low/50 p-2 -m-2 rounded-lg">
+<span class="verse-number font-bold text-primary mr-2">3</span>
+                        ኣምላኽ ድማ፡ ብርሃን ይኹን፡ በለ። ብርሃን ከኣ ኰነ።
+                        <span class="block mt-2 text-on-surface-variant text-base opacity-70 italic font-light">And God said, "Let there be light," and there was light.</span>
+</p>
+<p class="relative group cursor-pointer transition-colors hover:bg-surface-container-low/50 p-2 -m-2 rounded-lg">
+<span class="verse-number font-bold text-primary mr-2">4</span>
+                        ኣምላኽ ድማ እቲ ብርሃን ጽቡቕ ከም ዝዀነ ረኣየ። ኣምላኽ ከኣ ነቲ ብርሃን ካብቲ ጸልማት ፈለዮ።
+                        <span class="block mt-2 text-on-surface-variant text-base opacity-70 italic font-light">God saw that the light was good, and he separated the light from the darkness.</span>
+</p>
+<div class="py-12 border-t border-transparent flex items-center justify-between">
+<button class="flex items-center gap-4 text-sm font-semibold hover:text-primary transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+<span>REVELATION 22</span>
+</button>
+<button class="flex items-center gap-4 text-sm font-semibold hover:text-primary transition-colors">
+<span>GENESIS 2</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="w-full py-12 border-t-0 bg-[#f9f9f9] dark:bg-neutral-950 flex flex-col items-center justify-center gap-6 px-4">
+<div class="flex gap-8">
+<a class="text-xs uppercase tracking-widest font-medium text-neutral-400 dark:text-neutral-600 hover:text-[#005da8] dark:hover:text-blue-300 transition-colors" href="#">About</a>
+<a class="text-xs uppercase tracking-widest font-medium text-neutral-400 dark:text-neutral-600 hover:text-[#005da8] dark:hover:text-blue-300 transition-colors" href="#">Privacy</a>
+<a class="text-xs uppercase tracking-widest font-medium text-neutral-400 dark:text-neutral-600 hover:text-[#005da8] dark:hover:text-blue-300 transition-colors" href="#">Terms</a>
+<a class="text-xs uppercase tracking-widest font-medium text-neutral-400 dark:text-neutral-600 hover:text-[#005da8] dark:hover:text-blue-300 transition-colors" href="#">Support</a>
+</div>
+<p class="text-xs text-neutral-400 opacity-60">© The Sacred Library. Digital Sanctuary for the Word.</p>
+</footer>
+</main>
+<!-- Right Side Study Tools Sidebar (Conditional/Secondary) -->
+<aside class="hidden xl:flex flex-col w-80 bg-surface-container-low border-l-0 py-10 px-6 gap-8">
+<div>
+<h3 class="text-xs uppercase tracking-widest font-bold text-primary mb-6">Cross References</h3>
+<div class="space-y-6">
+<div class="group">
+<p class="text-[0.75rem] font-bold mb-1 group-hover:text-primary transition-colors cursor-pointer">Psalm 33:6</p>
+<p class="text-sm text-on-surface-variant leading-relaxed line-clamp-3">"By the word of the Lord the heavens were made, their starry host by the breath of his mouth."</p>
+</div>
+<div class="group">
+<p class="text-[0.75rem] font-bold mb-1 group-hover:text-primary transition-colors cursor-pointer">John 1:1-3</p>
+<p class="text-sm text-on-surface-variant leading-relaxed line-clamp-3">"In the beginning was the Word, and the Word was with God, and the Word was God."</p>
+</div>
+</div>
+</div>
+<div class="mt-8">
+<h3 class="text-xs uppercase tracking-widest font-bold text-primary mb-6">Your Notes</h3>
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm border border-outline-variant/10">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-sm text-primary">edit</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Gen 1:2</span>
+</div>
+<p class="text-sm text-on-surface-variant italic">Reflecting on the 'hovering' of the Spirit. A sense of divine anticipation before creation.</p>
+</div>
+</div>
+<div class="mt-auto">
+<div class="rounded-2xl overflow-hidden relative aspect-square bg-neutral-200">
+<img class="object-cover w-full h-full opacity-80 mix-blend-multiply" data-alt="dramatic cinematic view of a dark stormy ocean under a single beam of ethereal celestial light breaking through heavy clouds" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxKlIOn5-c9MA1jK1Rbkg0zD3Fvu8_RM8JAxPhQW7EdeHKH6zEM1lOjQcWQNNy2awdYNxVL79LtAb_Manb5idiyjRlFL2b5m6TPnNlBFwpkxQZecTbinFyFDfA6LjalXKyVzu4zLaSIWYG9dwsbViOC4W899K8fCZv2lwT8pmeVkQ7qKDCQSpecn8PiVxtQlc3iSLWpx2dZG4wrWtJ4cXNtrekLxXstcmTmultcatZUjreBau0GWVRgG-1AzPk2Mz8u6yKf6RiSH2G"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent p-4 flex flex-col justify-end">
+<p class="text-white text-xs font-bold uppercase tracking-widest mb-1">Daily Meditation</p>
+<p class="text-white/90 text-sm font-medium">The Power of Creation</p>
+</div>
+</div>
+</div>
+</aside>
+</div>
+<!-- Mobile Bottom Navigation -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 bg-surface/90 backdrop-blur-lg flex justify-around items-center py-4 px-2 z-50 border-t border-outline-variant/10">
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">menu_book</span>
+<span class="text-[10px] font-bold uppercase">Read</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant opacity-60">
+<span class="material-symbols-outlined">search</span>
+<span class="text-[10px] font-bold uppercase">Search</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant opacity-60">
+<span class="material-symbols-outlined">bookmark</span>
+<span class="text-[10px] font-bold uppercase">Saved</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant opacity-60">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="text-[10px] font-bold uppercase">Me</span>
+</button>
+</nav>
+</body></html>

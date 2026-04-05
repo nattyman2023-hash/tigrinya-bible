@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:bible.geezexperience.com)",
+      "Bash(curl -k -s \"http://bible.geezexperience.com/main.d9f479e95cc2eff376a8.js\")"
+    ]
+  }
+}
