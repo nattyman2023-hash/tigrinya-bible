@@ -153,7 +153,7 @@ export default function BibleReader() {
       try {
         const [tig, eng] = await Promise.all([
           fetchChapter(bookId, chapter, 'tigrinya'),
-          fetchChapter(bookId, chapter, 'english'),
+          fetchChapter(bookId, chapter, 'english').catch(() => []),
         ]);
         setTigrinyaVerses(Array.isArray(tig) ? tig : []);
         setEnglishVerses(Array.isArray(eng) ? eng : []);
